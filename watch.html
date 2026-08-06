@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Watch - MyFlix</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="watch-body">
+  <header class="watch-header">
+    <a href="index.html">← Back to MyFlix</a>
+  </header>
+
+  <main class="watch-page">
+    <div id="watchStatus" class="status-message">Loading movie...</div>
+
+    <section id="watchContent" class="hidden">
+      <video id="videoPlayer" controls playsinline preload="metadata"></video>
+
+      <div class="watch-details">
+        <p class="eyebrow">NOW PLAYING</p>
+        <h1 id="movieTitle"></h1>
+        <div id="movieMeta" class="meta"></div>
+        <p id="movieDescription" class="description"></p>
+        <p id="resumeMessage" class="resume-message"></p>
+      </div>
+    </section>
+  </main>
+
+  <script type="module" src="js/watch.js"></script>
+</body>
+</html>

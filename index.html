@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MyFlix</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="index.html">MYFLIX</a>
+    <nav>
+      <a class="active" href="index.html">Home</a>
+      <a href="upload.html">Upload</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero hidden">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">FEATURED</p>
+        <h1 id="heroTitle">Featured Movie</h1>
+        <p id="heroDescription"></p>
+        <a id="heroPlay" class="primary-button" href="#">▶ Play</a>
+      </div>
+    </section>
+
+    <section class="library-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">YOUR LIBRARY</p>
+          <h2>Movies</h2>
+        </div>
+        <input id="searchInput" class="search" type="search" placeholder="Search movies..." />
+      </div>
+
+      <div id="statusMessage" class="status-message">Loading your movies...</div>
+      <div id="movieGrid" class="movie-grid"></div>
+    </section>
+  </main>
+
+  <script type="module" src="js/home.js"></script>
+</body>
+</html>

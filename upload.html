@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Upload - MyFlix</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="index.html">MYFLIX</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a class="active" href="upload.html">Upload</a>
+    </nav>
+  </header>
+
+  <main class="form-page">
+    <section class="upload-card">
+      <p class="eyebrow">ADD TO YOUR LIBRARY</p>
+      <h1>Upload a movie</h1>
+      <p class="muted">No login. Choose a poster, choose a movie, and press upload.</p>
+
+      <form id="uploadForm">
+        <label>
+          Movie title
+          <input id="title" type="text" required maxlength="120" placeholder="Movie name" />
+        </label>
+
+        <label>
+          Description
+          <textarea id="description" rows="4" maxlength="800" placeholder="What is the movie about?"></textarea>
+        </label>
+
+        <div class="form-row">
+          <label>
+            Release year
+            <input id="year" type="number" min="1888" max="2100" placeholder="2026" />
+          </label>
+
+          <label>
+            Runtime
+            <input id="runtime" type="text" maxlength="30" placeholder="1h 42m" />
+          </label>
+
+          <label>
+            Genre
+            <input id="genre" type="text" maxlength="60" placeholder="Action" />
+          </label>
+        </div>
+
+        <label>
+          Poster / thumbnail
+          <input id="thumbnailFile" type="file" accept="image/*" required />
+        </label>
+
+        <label>
+          Movie file
+          <input id="videoFile" type="file" accept="video/*" required />
+        </label>
+
+        <p class="muted small">MP4 using H.264 video and AAC audio works best in browsers.</p>
+
+        <button id="uploadButton" class="primary-button full" type="submit">Upload to MyFlix</button>
+
+        <div class="progress-shell">
+          <div id="progressBar" class="progress-bar"></div>
+        </div>
+
+        <p id="uploadStatus" class="status-message"></p>
+      </form>
+    </section>
+  </main>
+
+  <script type="module" src="js/upload.js"></script>
+</body>
+</html>
